@@ -219,7 +219,7 @@ Here is the [documentation](https://docs.datadoghq.com/serverless/aws_lambda/ins
 
 2- Install the Datadog CLI client:
 ```
-# npm install -g @datadog/datadog-ci
+# sudo npm install -g @datadog/datadog-ci
 ```
 
 3- Set 2 environment variables for the Datadog site and API Key (replace value in bold with appropriate value):
