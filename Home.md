@@ -224,7 +224,7 @@ Here is the [documentation](https://docs.datadoghq.com/serverless/aws_lambda/ins
 
 3- Set 2 environment variables for the Datadog site and API Key (replace value in bold with appropriate value):
 ```
-# export DATADOG_SITE="http://datadoghq.com/"
+# export DATADOG_SITE="datadoghq.com"
 # export DATADOG_API_KEY="<YOUR_DATADOG_API_KEY>"
 ```
 
